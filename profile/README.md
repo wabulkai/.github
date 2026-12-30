@@ -28,6 +28,8 @@
 
 ### Start Building in 60 Seconds
 - **Public REST API Docs & Postman Collection:** [wabulkai/wabulkai-api-docs](https://github.com/wabulkai/wabulkai-api-docs)
+- **Google Sheets WhatsApp Bulk Sender (Apps Script):** [wabulkai/wabulkai-google-sheets](https://github.com/wabulkai/wabulkai-google-sheets)
+- **n8n Workflow Templates (JSON):** [wabulkai/wabulkai-n8n-templates](https://github.com/wabulkai/wabulkai-n8n-templates)
 - **Excel WhatsApp Bulk Sender (VBA + XLSX):** [wabulkai/wabulkai-excel-sender](https://github.com/wabulkai/wabulkai-excel-sender)
 - **Code Examples:** cURL, Node.js, Python, PHP, and importable **n8n Workflow JSON**
 - **Simple Pricing:** **₹299/month** (India) | **$5 USD/month** (Global) &bull; Annual Save 20%
